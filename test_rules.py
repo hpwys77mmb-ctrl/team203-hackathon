@@ -13,6 +13,7 @@ from rules import can_register, team_status
 LIMIT_CASES = [
     (4, True, 72, True),  # example: normal team
     (5, True, 72, True),  # TC1
+    (6, True, 72, False),  # TC2
 ]
 
 # team_status(members, hours_since_drop)  ->  "active", "waiting" or "cancelled"
